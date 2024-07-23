@@ -3,5 +3,5 @@ This is a general purpose AI. It is meant to be easy to implement in any project
 
 
 With help from:
--Chap
--googa poola moola palooza 
+* Chap
+* googa poola moola palooza 

@@ -1,4 +1,7 @@
 Step 1 create an instance of your AI 
+1. GPAI ai = new GPAI
+2. change all the settings using GPAI.settings
+3. then use ai.initializer() 
 (look in the comments to see the paramaters)
 step 2 make an int decision = ML.decision to figure get an action
 simply use a statement or an array of functions to get do the action.

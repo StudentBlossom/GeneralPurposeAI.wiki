@@ -23,3 +23,8 @@ The bits represent the bytes in the long and we mask it.
 Bytetolong
 we get the input bytearray and simply put them all into a long, 8 bytes = 64 bits. a long = 64 bits.
 
+Decision
+THis is a very convoluted, complicated function.
+Very simple usage, you put in your input array, you get a single number between 1 and (including) n where n is the amount of decisions.
+What actually happens:
+it uses bytetolong to make a long out of the input, then using a forloop and bytemask it generates every single combination, it also looks up the generated combinations in it's learned data, then getting the weights from that it uses the addweights to create weights for the decision making

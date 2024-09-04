@@ -27,4 +27,4 @@ Decision
 THis is a very convoluted, complicated function.
 Very simple usage, you put in your input array, you get a single number between 1 and (including) n where n is the amount of decisions.
 What actually happens:
-it uses bytetolong to make a long out of the input, then using a forloop and bytemask it generates every single combination, it also looks up the generated combinations in it's learned data, then getting the weights from that it uses the addweights to create weights for the decision making
+it uses bytetolong to make a long out of the input, then using a forloop and bytemask it generates every single combination, it also looks up the generated combinations in it's learned data, then getting the weights from that it uses the addweights to create weights for the decision making. Then it generates each comparison n-1 times, once loose and once including he remaining variables.

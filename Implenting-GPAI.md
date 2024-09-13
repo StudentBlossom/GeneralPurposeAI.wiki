@@ -9,6 +9,8 @@ you can have 1 AI work multiple times a tick, parallel but they work from the sa
 After making an instance you can change the settings (highly recommended) please use the static .initializer() function.
 for any helps or tips please ask on this github page
 
+You have implemented your AI, but how do you really use it? well the int it gives when you make it a decision is 1 to and including n (so if you set it to 3 it will return 1 2 3) IF your AI returns 0 it means that it believes it has no viable options. you either put makesamechoices to false, or donkey to true, or some of the other settings, it can never be 0 on it's own. it is up to you to handle it.
+
 //The reason why you have to initialize is cause 1 some arrays have to be declared with size and 2 some arrays have to be generated with values from settings
 
 =====example======

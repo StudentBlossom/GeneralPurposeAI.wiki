@@ -6,6 +6,8 @@
 * A dictionary is used to store values associated with a number.
 * an input is/can never be 0
 
+# DETAILED EXPLENATION IN NON TECHNICAL TERMS
+
 ### HOW DOES IT WORK (ultra-basic)
 The AI has a memory that consists of the inputs/enviroment and what options are good in what environment and which options are bad. You give it the full environment(the inputs) and it goes through different ways of looking at the environment and thinks back into it's memory to see which option (output) is a good/bad idea, then at the end it gives you what it options it thinks you should do!
 
